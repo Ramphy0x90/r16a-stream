@@ -18,7 +18,7 @@ dependencies:
   flutter_appauth: 13.0.0
   flutter_riverpod: 3.5.0
   flutter_secure_storage: 11.2.0
-  go_router: 18.1.4
+  go_router: 18.1.5
   # Pinned by flutter_localizations of the SDK in use.
   intl: 0.20.3
   material_ui: 1.11.0
