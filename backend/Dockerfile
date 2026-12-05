@@ -7,7 +7,7 @@
 #
 # Base images are pinned by digest. Refresh with `docker buildx imagetools inspect <image:tag>`.
 
-FROM rust:1.100.0-slim-trixie@sha256:6f14b2b4b278ec0d50aa1d69541c304ce0f95e0f6268487aa9924af1c2e9aebe AS chef
+FROM rust:1.100.1-slim-trixie@sha256:391b75c3f92c9be38199a8c5b93a4e05394f1b33e288aac99f327706f918a578 AS chef
 # The image already holds this toolchain. Naming it keeps rust-toolchain.toml from asking
 # rustup to download the clippy and rustfmt components a build does not need.
 ENV RUSTUP_TOOLCHAIN=1.100.0 CARGO_NET_RETRY=5
