@@ -4,7 +4,7 @@
 #
 # Base images are pinned by digest. Refresh with `docker buildx imagetools inspect <image:tag>`.
 
-FROM node:26.13.1-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS build
+FROM node:26.14.0-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS build
 WORKDIR /repo
 # npm ci checks every workspace against the lockfile, so all workspace manifests come first.
 COPY package.json package-lock.json .prettierrc ./
